@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(111, 156, 252);
+}
+
+ul {
+
+    list-style: none;
+    padding: 0;
+
+}
+
+li {
+    margin-bottom: 40px;
+}
+
+hr {
+
+    margin: 20px 0;
+}
+
+.botaovoltar {
+
+    background-color: rgb(4, 142, 255);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+
+}
+
+.botaovoltar:hover {
+
+    background-color: rgb(2, 112, 200);
+}
+
+.figurelista {
+    max-width: 446px;
+    margin: 10px auto;
+}
+
+.imglista {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.captionlista {
+    text-align: center;
+    font-style: italic;
+    margin-top: 8px;
+    color: #555;
+}
+
+#sobrefig {
+    max-width: 500px;
+    margin: 10px auto;
+}
+
+#sobreimg {
+    width: 100%;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: rgb(74, 122, 255);
+
+}
+
+.botaoclasse {
+
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    justify-content: center;
+
+}
+
+.imagensclasse {
+
+    display: flex;
+    gap: 20px;
+    margin-top: 100px;
+    border-radius: 10px;
+
+}
+
+.imagensclasse img {
+    max-width: 446px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.botaolink {
+
+    background-color: rgb(4, 142, 255);
+    color: white;
+    border: none;
+    padding: 20px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+
+}
+
+.botaolink:hover {
+
+    background-color: rgb(2, 112, 200);
+}
+
+#tabelapreco {
+
+border: 5px solid blue;
+text-align: center;
+height: auto;
+width: auto;
+
+}
+
+.topo{
+
+background-color:blue;
+text-align: center;
+
+}
+
+.infor{
+
+background-color:rgb(62, 130, 255);
+text-align: left;
+
+}
+
+
